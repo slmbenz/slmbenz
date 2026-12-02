@@ -35,10 +35,9 @@ Focused on technical ownership, maintainable code, engineering quality and trans
 
 ## 🤝 Let's Connect
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdessalem-benzarti-07937694/)
 [![Email](https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=maildotru&logoColor=white)](mailto:abdessalem_benzarti@hotmail.fr)
 
 **Languages:** German · English · French · Arabic
 
 ---
-
-<sub>My public repositories showcase personal projects and technical exploration. Most of my professional work involves proprietary enterprise applications.</sub>
